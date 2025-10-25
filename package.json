@@ -1,0 +1,28 @@
+{
+  "name": "chai-code1",
+  "version": "1.0.0",
+  "description": "my first baceknd code project",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "firstprogram",
+    "chai",
+    "code",
+    "bacekend",
+    "aslam",
+    "beg"
+  ],
+  "author": "Aslam Beg",
+  "license": "ISC",
+  "devDependencies": {
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
